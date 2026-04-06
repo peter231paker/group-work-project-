@@ -1,0 +1,142 @@
+/* 🌐 General Page */
+body {
+  background-image: url('https://uoeld.ac.ke/sites/default/files/styles/large/public/cover/2026-03/side-admin-resized.cover_.JPG?itok=OufnkxY4'); /* Path to your image */
+  background-size: cover;   /* Makes it cover the whole page */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-position: center;  /* Centers the image */
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: black;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 🌙 Dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+/* 📦 Login Box */
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: background-color 0.3s, border 0.3s;
+}
+
+/* Adapt login box in dark mode */
+body.dark-mode .login-container {
+  background-color: #1e1e1e;
+  border: 1px solid gray;
+}
+
+/* 📝 Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: inherit;
+  color: inherit;
+  transition: border-color 0.3s, color 0.3s;
+}
+
+/* Placeholder text */
+input::placeholder {
+  color: #888;
+  transition: color 0.3s;
+}
+
+body.dark-mode input::placeholder {
+  color: #ccc;
+}
+
+/* 🔘 Buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4CAF50; /* light mode */
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Dark mode for buttons */
+body.dark-mode button {
+  background-color: #1f7a1f; /* darker green for dark mode */
+}
+
+body.dark-mode button:hover {
+  background-color: #39a839;
+}
+
+/* 🌙 Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+.switch input:checked + .slider {
+  background-color: #4CAF50;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Mode text below switch */
+#modeText {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#group{
+  margin-top: 1px;
+  text-align: left;
+
+}
+

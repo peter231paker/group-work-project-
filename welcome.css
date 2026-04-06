@@ -1,0 +1,66 @@
+body{
+    background-image: url('https://cdn.wallpapersafari.com/5/77/0vPEqd.jpg'); /* path to your image */
+    background-repeat: no-repeat;           /* prevent tiling */
+    background-size: cover;                 /* cover entire area */
+    background-position: center;            /* center the image */
+    background-attachment: fixed;           /* keeps image fixed when scrolling */
+
+}
+
+
+
+/* Navbar container */
+.navbar {
+    background-color: #333;
+    display: flex;
+    flex-direction: column; /* stack links vertically */
+    width: 400px; /* optional width */
+}
+
+/* Links inside navbar */
+.navbar a {
+    display: block;
+    color: white;
+    text-align: left;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+/* Hover effect for links */
+.navbar a:hover {
+    background-color: #575757;
+    color: white;
+}
+
+/* Active link */
+.navbar a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: static; /* needed for absolute positioning of dropdown content */
+}
+/* Dropdown content */
+.dropdown-content {
+    display: none;              /* hidden by default */
+    position: relative;         /* relative to parent */
+    background-color: #444;     
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 300px;                /* allow width to adjust */
+    max-width: none ;           /* prevent overflow beyond screen */
+    white-space: normal;        /* allow normal wrapping only at screen edge */
+}
+
+/* Show dropdown content on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.content {
+    color : white;
+}
